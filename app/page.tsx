@@ -21,29 +21,28 @@ export default function Portfolio() {
       title: "AI SaaS Platform",
       description: "Subscription-based platform using Gemini AI for content generation, resume review, and Cloudinary for image processing.",
       tech: ["Next.js", "Gemini AI", "PostgreSQL", "Clerk"],
-      github: "YOUR_GITHUB_LINK_HERE",
-      live: "YOUR_LIVE_LINK_HERE"
+    
+      live: "https://ai-saas-omega-drab.vercel.app"
     },
     {
       title: "Social Media Ecosystem",
       description: "Real-time networking platform with VoIP calling, social graph, stories, and Redux-driven state management.",
       tech: ["React", "Node.js", "Socket.io", "Redux"],
       github: "YOUR_GITHUB_LINK_HERE",
-      live: "YOUR_LIVE_LINK_HERE"
+      live: "https://social-media-opal-one.vercel.app"
     },
     {
       title: "Luxury Hotel Booking",
       description: "Full-stack reservation engine featuring secure authentication, live room availability, and a responsive dashboard.",
       tech: ["MERN Stack", "Tailwind", "JWT"],
       github: "YOUR_GITHUB_LINK_HERE",
-      live: "YOUR_LIVE_LINK_HERE"
+      live: "https://pakstay-chi.vercel.app"
     },
     {
       title: "Predictive ML Housing Model",
       description: "Machine learning regression model deployed via Flask to predict real estate prices with high accuracy.",
       tech: ["Python", "Flask", "Scikit-learn", "Pandas"],
-      github: "YOUR_GITHUB_LINK_HERE",
-      live: "YOUR_LIVE_LINK_HERE"
+      
     }
   ];
 
@@ -183,7 +182,7 @@ export default function Portfolio() {
                   </div>
                   <div className="flex items-center gap-4 text-neutral-300 group">
                     <div className="p-3 rounded-full bg-white/5 border border-white/10 group-hover:border-cyan-500/50 group-hover:text-cyan-400 transition-colors"><Phone size={20} /></div>
-                    <span className="text-lg">03288500929</span>
+                    <span className="text-lg">03039453569</span>
                   </div>
                   <div className="flex items-center gap-4 text-neutral-300 group">
                     <div className="p-3 rounded-full bg-white/5 border border-white/10 group-hover:border-cyan-500/50 group-hover:text-cyan-400 transition-colors"><MapPin size={20} /></div>
@@ -193,7 +192,7 @@ export default function Portfolio() {
               </div>
 
               <form action="https://api.web3forms.com/submit" method="POST" className="flex flex-col gap-5">
-                <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY_HERE" />
+                <input type="hidden" name="access_key" value="2bf1f18b-11e6-4247-a4e8-99217d369a72" />
                 
                 <input type="text" name="name" required placeholder="Your Name" className="w-full bg-black/50 border border-white/10 rounded-xl px-5 py-4 text-white focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 placeholder-neutral-500 transition-all" />
                 <input type="email" name="email" required placeholder="Your Email" className="w-full bg-black/50 border border-white/10 rounded-xl px-5 py-4 text-white focus:outline-none focus:border-cyan-500 focus:ring-1 focus:ring-cyan-500 placeholder-neutral-500 transition-all" />
