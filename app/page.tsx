@@ -93,7 +93,7 @@ export default function Portfolio() {
               Explore My Work
             </a>
             
-            <a href="YOUR_GOOGLE_DRIVE_CV_LINK_HERE" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2 border border-neutral-700 hover:border-cyan-500/50 bg-neutral-900/50 hover:bg-neutral-800 text-white px-8 py-3 h-14 rounded-xl transition-all duration-300 backdrop-blur-sm">
+            <a href="https://drive.google.com/file/d/1L1Fo8OrDNfXth0VxfOD90qaONPHZvgeH/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="group flex items-center gap-2 border border-neutral-700 hover:border-cyan-500/50 bg-neutral-900/50 hover:bg-neutral-800 text-white px-8 py-3 h-14 rounded-xl transition-all duration-300 backdrop-blur-sm">
               <Download size={20} className="group-hover:-translate-y-1 transition-transform" />
               Download Resume
             </a>
