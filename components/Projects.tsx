@@ -1,7 +1,7 @@
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "./ui/card";
 import { Button } from "./ui/button";
 
-const myProjects = [
+const projects = [
   {
     title: "AI SaaS Webapp",
     description: "An artificial intelligence software-as-a-service platform with subscription management.",
@@ -25,13 +25,19 @@ const myProjects = [
     description: "Interactive platform for users to connect, share posts, and engage in real-time conversations.",
     tech: ["MERN Stack", "Socket.io", "Redux"],
     link: "#"
+  },
+  {
+    title: "Enterprise Directory Scanner",
+    description: "An advanced Node.js utility for deep directory traversal. It recursively counts files, folders, and extracts page metrics from PDFs, Word, XML, Emails, and even from inside compressed ZIP archives. Includes a custom licensing system.",
+    tech: ["Node.js", "Recursive Scanning", "ZIP Parsing", "Licensing Auth"],
+    link: "#"
   }
 ];
 
 export default function Projects() {
   return (
     <div id="projects" className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-      {myProjects.map((project, index) => (
+      {projects.map((project, index) => (
         <Card key={index} className="bg-slate-900 border-slate-800 text-white">
           <CardHeader>
             <CardTitle className="text-xl text-cyan-400">{project.title}</CardTitle>

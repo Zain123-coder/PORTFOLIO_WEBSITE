@@ -38,6 +38,13 @@ export default function Portfolio() {
       github: "YOUR_GITHUB_LINK_HERE",
       live: "https://pakstay-chi.vercel.app"
     },
+    
+  {
+    title: "Enterprise Directory Scanner",
+    description: "An advanced Node.js utility for deep directory traversal. It recursively counts files, folders, and extracts page metrics from PDFs, Word, XML, Emails, and even from inside compressed ZIP archives. Includes a custom licensing system.",
+    tech: ["Node.js", "Recursive Scanning", "ZIP Parsing", "Licensing Auth"],
+    link: "#"
+  },
     {
       title: "Predictive ML Housing Model",
       description: "Machine learning regression model deployed via Flask to predict real estate prices with high accuracy.",
@@ -178,7 +185,7 @@ export default function Portfolio() {
                 <div className="space-y-6">
                   <div className="flex items-center gap-4 text-neutral-300 group">
                     <div className="p-3 rounded-full bg-white/5 border border-white/10 group-hover:border-cyan-500/50 group-hover:text-cyan-400 transition-colors"><Mail size={20} /></div>
-                    <span className="text-lg">zainjutt69696968@gmail.com</span>
+                    <span className="text-lg">zain.dev.contact@gmail.com</span>
                   </div>
                   <div className="flex items-center gap-4 text-neutral-300 group">
                     <div className="p-3 rounded-full bg-white/5 border border-white/10 group-hover:border-cyan-500/50 group-hover:text-cyan-400 transition-colors"><Phone size={20} /></div>
